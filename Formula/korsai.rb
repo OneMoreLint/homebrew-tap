@@ -3,6 +3,7 @@ class Korsai < Formula
   homepage "https://github.com/OneMoreLint/korsai"
   version "0.1.0"
   license any_of: ["MIT", "Apache-2.0"]
+  preserve_rpath
 
   on_macos do
     on_arm do
