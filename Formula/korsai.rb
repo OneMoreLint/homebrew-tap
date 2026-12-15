@@ -1,29 +1,29 @@
 class Korsai < Formula
   desc "Deterministic Rust linter against AI slop via rustc_driver"
   homepage "https://github.com/OneMoreLint/korsai"
-  version "0.8.3"
+  version "0.9.0"
   license "MIT"
   preserve_rpath
 
   on_macos do
     on_arm do
-      url "https://github.com/OneMoreLint/korsai/releases/download/v0.8.3/korsai-0.8.3-aarch64-apple-darwin.tar.gz"
-      sha256 "bea2464333e2fee17dcc2a8b51436689bec99056ab4f65d5c37c0bea3da08dcb"
+      url "https://github.com/OneMoreLint/korsai/releases/download/v0.9.0/korsai-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0e6eea518c64b3a957c18aad64a9d6b419294237d30b988391ece0df6ea800ac"
     end
     on_intel do
-      url "https://github.com/OneMoreLint/korsai/releases/download/v0.8.3/korsai-0.8.3-x86_64-apple-darwin.tar.gz"
-      sha256 "7e43310e3a10d3ebaa4b5b74a1365a0d6f6298c689d66001bc3ace0c0922a33a"
+      url "https://github.com/OneMoreLint/korsai/releases/download/v0.9.0/korsai-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "4d803a935f432ec94e2bf6090ba6011e6612f2298a18ccffa58b646a53a97bfe"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/OneMoreLint/korsai/releases/download/v0.8.3/korsai-0.8.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9f03076c3969277866efd9e1dbfe680ac2644f200905cc6e60f71a77e3048f4f"
+      url "https://github.com/OneMoreLint/korsai/releases/download/v0.9.0/korsai-0.9.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "c2c1c22bf4c302532295eb90413e5cbf28e3729335a2590ebc9599b2e8b6d178"
     end
     on_arm do
-      url "https://github.com/OneMoreLint/korsai/releases/download/v0.8.3/korsai-0.8.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5866f8ac7b08c1b2a64fbea935a47a12051dc2f039ba336b6236d27cdba268d9"
+      url "https://github.com/OneMoreLint/korsai/releases/download/v0.9.0/korsai-0.9.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3232014b62e93dbe2bc331d7695060645674ab5c3de0c6cf63e805a3e5ccc2f8"
     end
   end
 
