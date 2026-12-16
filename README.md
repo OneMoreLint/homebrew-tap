@@ -4,6 +4,7 @@ Official [Homebrew](https://brew.sh/) tap for [OneMoreLint](https://github.com/O
 
 | Formula | What it lints | Install |
 |---|---|---|
+| [`jakiri`](https://github.com/OneMoreLint/jakiri) | Java Gradle builds | `brew install onemorelint/tap/jakiri` |
 | [`korsai`](https://github.com/OneMoreLint/korsai) | Rust workspaces | `brew install onemorelint/tap/korsai` |
 | [`kotachi`](https://github.com/OneMoreLint/kotachi) | Kotlin Gradle builds | `brew install onemorelint/tap/kotachi` |
 
@@ -11,7 +12,7 @@ Or tap first:
 
 ```bash
 brew tap onemorelint/tap
-brew install korsai kotachi
+brew install jakiri korsai kotachi
 ```
 
-`kotachi` runs on the JDK from Homebrew's `openjdk` formula, which it installs as a dependency.
+`jakiri` and `kotachi` run on the JDK from Homebrew's `openjdk` formula, which they install as a dependency.
