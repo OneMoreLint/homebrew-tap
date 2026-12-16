@@ -1,8 +1,8 @@
 class Jakiri < Formula
   desc "Whole-program linter for Java that finds structural slop"
   homepage "https://github.com/OneMoreLint/jakiri"
-  url "https://github.com/OneMoreLint/jakiri/releases/download/v0.1.0/jakiri-0.1.0.tar.gz"
-  sha256 "693ebd84adaa8d37334c3c8eae0aca21df29f59200e0d14e6adefb538283dd97"
+  url "https://github.com/OneMoreLint/jakiri/releases/download/v0.1.1/jakiri-0.1.1.tar.gz"
+  sha256 "0a6858561965b937e33a40fb75fe2b03a0b34afdb7444f7b3f54b7865de7a990"
   license "MIT"
 
   depends_on "openjdk"
